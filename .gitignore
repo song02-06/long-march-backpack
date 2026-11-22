@@ -1,0 +1,36 @@
+# 依赖与构建产物
+node_modules/
+dist/
+build/
+*.tsbuildinfo
+
+# 环境变量与密钥（切勿提交，含真实 API 密钥）
+.env
+.env.local
+.env.*.local
+.env.*
+!.env.local.example
+!.env.example
+
+# WorkBuddy / AI 工作区数据（项目本地数据，非交付内容）
+.workbuddy/
+.workbuddy-ai/
+
+# 日志与系统文件
+*.log
+.DS_Store
+Thumbs.db
+
+# 临时脚本
+_process_images.py
+_recolor.py
+
+# 生成/原始素材图片（体积大，非源码，仅忽略项目根目录散落的图片）
+/generated-images/
+/raw_items/
+long-march-backpack/raw_items/
+/背包配色检查*.png
+/预背包配色检查.png
+
+# 部署脚本与服务器配置（可按需保留，默认不提交）
+deploy/
